@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de [Sindy Cardona]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-section">
+        <div class="hero-content">
+            <img src="sindy.jpeg" alt="Fotografía del Diseñador" class="profile-photo">
+            <h1>[Sindy Cardona]</h1>
+            <p class="tagline">¡De todo lo que traes encima, la actitud es lo más IMPORTANTE!</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>Acerca de Mí</h2>
+            <p>¡Hola! Soy Sindy Cardona, profesional en Diseño Gráfico pronta a egresar, me especializo en publicidad digitaly diseño en ilustración, me apasiona trabajar en proyectos que transmitan mensajes de acción social.</p>
+        </section>
+
+        <section id="portfolio">
+            <h2>Portafolio</h2>
+            <div class="gallery">
+                <div class="portfolio-item">
+                    <img src="baner.png" alt="Producción Sostenible del café">
+                    <div class="overlay">
+                        <h3>Producción Sostenible del Café</h3>
+                        <p>La producción sostenible en el cafe es una herramienta muy importante ya que nos permite cultivar el café con abonos 100% naturales evitando utilizar fertilizantes quimicos que deterioren el suelo.</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="collage.jpeg" alt="Introspección y Desarrollo Profesional">
+                    <div class="overlay">
+                        <h3>Introspección y Desarrollo Profesional</h3>
+                        <p>En este arte tiene que ver mucho con lo que soy, que lo que aspiro hacer dentro de 5 años, refleja la personalidad y la creatividad que tengo.</p>
+                    </div>
+                </div>
+                </div>
+        </section>
+
+        <section id="contact">
+            <h2>Hablemos</h2>
+            <p>Si tienes un proyecto en mente o simplemente quieres saludar, envíame un mensaje.</p>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+            <div id="formStatus"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sindy Cardona. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
